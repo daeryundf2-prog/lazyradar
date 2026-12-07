@@ -1,0 +1,906 @@
+{
+  "week": "2026-W50",
+  "generated_at": "2026-12-07 07:18:00 UTC",
+  "items": [
+    {
+      "name": "openclaw",
+      "github": "https://github.com/openclaw/openclaw",
+      "stars": 395753,
+      "forks": 83102,
+      "score": 80.81,
+      "rank_global": 1,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "hermes-agent",
+      "github": "https://github.com/nousresearch/hermes-agent",
+      "stars": 268843,
+      "forks": 61303,
+      "score": 78.87,
+      "rank_global": 2,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "n8n",
+      "github": "https://github.com/n8n-io/n8n",
+      "stars": 213373,
+      "forks": 61770,
+      "score": 77.87,
+      "rank_global": 4,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "deepseek-harness",
+      "github": "https://github.com/deepseek-ai/deepseek-harness",
+      "stars": 291704,
+      "forks": 36637,
+      "score": 78.78,
+      "rank_global": 3,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "AutoGPT",
+      "github": "https://github.com/Significant-Gravitas/AutoGPT",
+      "stars": 188326,
+      "forks": 45819,
+      "score": 77.07,
+      "rank_global": 5,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "transformers",
+      "github": "https://github.com/huggingface/transformers",
+      "stars": 169715,
+      "forks": 35419,
+      "score": 76.4,
+      "rank_global": 6,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "ollama",
+      "github": "https://github.com/ollama/ollama",
+      "stars": 189419,
+      "forks": 19444,
+      "score": 76.35,
+      "rank_global": 7,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "dify",
+      "github": "https://github.com/langgenius/dify",
+      "stars": 162552,
+      "forks": 25682,
+      "score": 75.93,
+      "rank_global": 8,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "llama.cpp",
+      "github": "https://github.com/ggerganov/llama.cpp",
+      "stars": 137982,
+      "forks": 26746,
+      "score": 75.25,
+      "rank_global": 10,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "ComfyUI",
+      "github": "https://github.com/comfyanonymous/ComfyUI",
+      "stars": 150293,
+      "forks": 17996,
+      "score": 75.28,
+      "rank_global": 9,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "browser-use",
+      "github": "https://github.com/browser-use/browser-use",
+      "stars": 122926,
+      "forks": 13772,
+      "score": 74.17,
+      "rank_global": 11,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "vllm",
+      "github": "https://github.com/vllm-project/vllm",
+      "stars": 98360,
+      "forks": 25809,
+      "score": 73.75,
+      "rank_global": 12,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "ragflow",
+      "github": "https://github.com/infiniflow/ragflow",
+      "stars": 95254,
+      "forks": 11530,
+      "score": 72.91,
+      "rank_global": 13,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "PaddleOCR",
+      "github": "https://github.com/PaddlePaddle/PaddleOCR",
+      "stars": 93890,
+      "forks": 11765,
+      "score": 72.87,
+      "rank_global": 14,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "MinerU",
+      "github": "https://github.com/opendatalab/MinerU",
+      "stars": 84817,
+      "forks": 6990,
+      "score": 71.97,
+      "rank_global": 16,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "unsloth",
+      "github": "https://github.com/unslothai/unsloth",
+      "stars": 81798,
+      "forks": 7776,
+      "score": 71.91,
+      "rank_global": 17,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "mem0",
+      "github": "https://github.com/mem0ai/mem0",
+      "stars": 70148,
+      "forks": 8370,
+      "score": 71.31,
+      "rank_global": 18,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "AnythingLLM",
+      "github": "https://github.com/Mintplex-Labs/anything-llm",
+      "stars": 68975,
+      "forks": 7828,
+      "score": 71.17,
+      "rank_global": 19,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "crewAI",
+      "github": "https://github.com/crewAIInc/crewAI",
+      "stars": 61592,
+      "forks": 9412,
+      "score": 70.84,
+      "rank_global": 20,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "llama_index",
+      "github": "https://github.com/run-llama/llama_index",
+      "stars": 53176,
+      "forks": 8746,
+      "score": 70.14,
+      "rank_global": 21,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "whisper.cpp",
+      "github": "https://github.com/ggerganov/whisper.cpp",
+      "stars": 55970,
+      "forks": 6412,
+      "score": 70.09,
+      "rank_global": 22,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "ai-job-search",
+      "github": "https://github.com/MadsLorentzen/ai-job-search",
+      "stars": 74843,
+      "forks": 23790,
+      "score": 72.49,
+      "rank_global": 15,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "LocalAI",
+      "github": "https://github.com/mudler/LocalAI",
+      "stars": 50732,
+      "forks": 4675,
+      "score": 69.39,
+      "rank_global": 24,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "langgraph",
+      "github": "https://github.com/langchain-ai/langgraph",
+      "stars": 45936,
+      "forks": 7966,
+      "score": 69.42,
+      "rank_global": 23,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "mindsdb",
+      "github": "https://github.com/mindsdb/mindsdb",
+      "stars": 39913,
+      "forks": 6228,
+      "score": 61.6,
+      "rank_global": 38,
+      "status": "⚡ Active"
+    },
+    {
+      "name": "sglang",
+      "github": "https://github.com/sgl-project/sglang",
+      "stars": 39489,
+      "forks": 11234,
+      "score": 69.07,
+      "rank_global": 25,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "diffusers",
+      "github": "https://github.com/huggingface/diffusers",
+      "stars": 35050,
+      "forks": 7547,
+      "score": 68.2,
+      "rank_global": 27,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "CopilotKit",
+      "github": "https://github.com/CopilotKit/CopilotKit",
+      "stars": 39161,
+      "forks": 4886,
+      "score": 68.31,
+      "rank_global": 26,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "dspy",
+      "github": "https://github.com/stanfordnlp/dspy",
+      "stars": 39403,
+      "forks": 3590,
+      "score": 68.07,
+      "rank_global": 28,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "FastGPT",
+      "github": "https://github.com/labring/FastGPT",
+      "stars": 30157,
+      "forks": 7390,
+      "score": 67.53,
+      "rank_global": 29,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "qdrant",
+      "github": "https://github.com/qdrant/qdrant",
+      "stars": 35914,
+      "forks": 2888,
+      "score": 67.47,
+      "rank_global": 30,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "fish-speech",
+      "github": "https://github.com/fishaudio/fish-speech",
+      "stars": 34054,
+      "forks": 2979,
+      "score": 60.27,
+      "rank_global": 40,
+      "status": "⚡ Active"
+    },
+    {
+      "name": "smolagents",
+      "github": "https://github.com/huggingface/smolagents",
+      "stars": 30699,
+      "forks": 3300,
+      "score": 66.91,
+      "rank_global": 32,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "Qwen-Code",
+      "github": "https://github.com/QwenLM/Qwen-Code",
+      "stars": 31173,
+      "forks": 3617,
+      "score": 67.05,
+      "rank_global": 31,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "haystack",
+      "github": "https://github.com/deepset-ai/haystack",
+      "stars": 27177,
+      "forks": 3549,
+      "score": 66.44,
+      "rank_global": 34,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "fastmcp",
+      "github": "https://github.com/jlowin/fastmcp",
+      "stars": 28887,
+      "forks": 2701,
+      "score": 66.47,
+      "rank_global": 33,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "DB-GPT",
+      "github": "https://github.com/eosphoros-ai/DB-GPT",
+      "stars": 20375,
+      "forks": 3042,
+      "score": 65.06,
+      "rank_global": 35,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "ktransformers",
+      "github": "https://github.com/kvcache-ai/ktransformers",
+      "stars": 19737,
+      "forks": 1614,
+      "score": 57.37,
+      "rank_global": 46,
+      "status": "⚡ Active"
+    },
+    {
+      "name": "weaviate",
+      "github": "https://github.com/weaviate/weaviate",
+      "stars": 16985,
+      "forks": 1442,
+      "score": 63.62,
+      "rank_global": 36,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "SubtitleEdit",
+      "github": "https://github.com/SubtitleEdit/subtitleedit",
+      "stars": 15241,
+      "forks": 1425,
+      "score": 63.14,
+      "rank_global": 37,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "SenseVoice",
+      "github": "https://github.com/FunAudioLLM/SenseVoice",
+      "stars": 9889,
+      "forks": 859,
+      "score": 60.82,
+      "rank_global": 39,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "DeepSeek-V3",
+      "github": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "stars": 104980,
+      "forks": 16740,
+      "score": 58.66,
+      "rank_global": 43,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "im-not-ai",
+      "github": "https://github.com/epoko77-ai/im-not-ai",
+      "stars": 6949,
+      "forks": 773,
+      "score": 59.2,
+      "rank_global": 41,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "maka",
+      "github": "https://github.com/apache/maka",
+      "stars": 6028,
+      "forks": 589,
+      "score": 58.34,
+      "rank_global": 44,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "DeepSeek-R1",
+      "github": "https://github.com/deepseek-ai/DeepSeek-R1",
+      "stars": 92068,
+      "forks": 11647,
+      "score": 57.77,
+      "rank_global": 45,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "koharu",
+      "github": "https://github.com/koharu-rs/koharu",
+      "stars": 6948,
+      "forks": 533,
+      "score": 58.87,
+      "rank_global": 42,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "voicevox",
+      "github": "https://github.com/VOICEVOX/voicevox",
+      "stars": 3320,
+      "forks": 383,
+      "score": 55.38,
+      "rank_global": 47,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "seamless-m4t",
+      "github": "https://github.com/facebookresearch/seamless_communication",
+      "stars": 11918,
+      "forks": 1187,
+      "score": 49.91,
+      "rank_global": 53,
+      "status": "✨ Fresh"
+    },
+    {
+      "name": "moshi",
+      "github": "https://github.com/kyutai-labs/moshi",
+      "stars": 11653,
+      "forks": 1081,
+      "score": 49.73,
+      "rank_global": 54,
+      "status": "✨ Fresh"
+    },
+    {
+      "name": "aider",
+      "github": "https://github.com/Aider-AI/aider",
+      "stars": 50384,
+      "forks": 5165,
+      "score": 54.45,
+      "rank_global": 48,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "ChatTTS",
+      "github": "https://github.com/2noise/ChatTTS",
+      "stars": 40060,
+      "forks": 4241,
+      "score": 53.28,
+      "rank_global": 49,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "CosyVoice",
+      "github": "https://github.com/FunAudioLLM/CosyVoice",
+      "stars": 24659,
+      "forks": 2831,
+      "score": 50.82,
+      "rank_global": 50,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "voicevox_core",
+      "github": "https://github.com/VOICEVOX/voicevox_core",
+      "stars": 1157,
+      "forks": 170,
+      "score": 50.09,
+      "rank_global": 51,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "awesome-japanese-llm",
+      "github": "https://github.com/llm-jp/awesome-japanese-llm",
+      "stars": 1451,
+      "forks": 49,
+      "score": 50.0,
+      "rank_global": 52,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "Mistral-Large",
+      "github": "https://github.com/mistralai/mistral-common",
+      "stars": 974,
+      "forks": 211,
+      "score": 49.53,
+      "rank_global": 55,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "Qwen-Agent",
+      "github": "https://github.com/QwenLM/Qwen-Agent",
+      "stars": 17312,
+      "forks": 1781,
+      "score": 48.88,
+      "rank_global": 56,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "XAgent",
+      "github": "https://github.com/OpenBMB/XAgent",
+      "stars": 8541,
+      "forks": 900,
+      "score": 45.22,
+      "rank_global": 59,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "Kiwi",
+      "github": "https://github.com/bab2min/Kiwi",
+      "stars": 818,
+      "forks": 85,
+      "score": 40.99,
+      "rank_global": 65,
+      "status": "⚡ Active"
+    },
+    {
+      "name": "GLM-4",
+      "github": "https://github.com/THUDM/GLM-4",
+      "stars": 7084,
+      "forks": 626,
+      "score": 44.1,
+      "rank_global": 61,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "text-generation-inference",
+      "github": "https://github.com/huggingface/text-generation-inference",
+      "stars": 10872,
+      "forks": 1292,
+      "score": 46.59,
+      "rank_global": null,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "InternVL",
+      "github": "https://github.com/OpenGVLab/InternVL",
+      "stars": 10180,
+      "forks": 794,
+      "score": 45.88,
+      "rank_global": 57,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "MindSearch",
+      "github": "https://github.com/InternLM/MindSearch",
+      "stars": 6949,
+      "forks": 684,
+      "score": 44.09,
+      "rank_global": 62,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "hibiki",
+      "github": "https://github.com/kyutai-labs/hibiki",
+      "stars": 1546,
+      "forks": 117,
+      "score": 39.03,
+      "rank_global": 68,
+      "status": "✨ Fresh"
+    },
+    {
+      "name": "donut",
+      "github": "https://github.com/clovaai/donut",
+      "stars": 6924,
+      "forks": 560,
+      "score": 43.9,
+      "rank_global": 63,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "natural-japanese",
+      "github": "https://github.com/coji/natural-japanese",
+      "stars": 2108,
+      "forks": 58,
+      "score": 44.77,
+      "rank_global": 60,
+      "status": "⚡ Active"
+    },
+    {
+      "name": "deep-text-recognition",
+      "github": "https://github.com/clovaai/deep-text-recognition-benchmark",
+      "stars": 3933,
+      "forks": 1125,
+      "score": 42.05,
+      "rank_global": 64,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "manga-ocr",
+      "github": "https://github.com/kha-white/manga-ocr",
+      "stars": 2847,
+      "forks": 145,
+      "score": 38.87,
+      "rank_global": 70,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "mokuro",
+      "github": "https://github.com/kha-white/mokuro",
+      "stars": 1804,
+      "forks": 123,
+      "score": 36.74,
+      "rank_global": 74,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "mecab-ipadic-neologd",
+      "github": "https://github.com/neologd/mecab-ipadic-neologd",
+      "stars": 2799,
+      "forks": 282,
+      "score": 39.37,
+      "rank_global": 67,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "rhasspy",
+      "github": "https://github.com/rhasspy/rhasspy",
+      "stars": 2752,
+      "forks": 209,
+      "score": 39.04,
+      "rank_global": null,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "langchain-kr",
+      "github": "https://github.com/teddylee777/langchain-kr",
+      "stars": 2059,
+      "forks": 726,
+      "score": 38.86,
+      "rank_global": 71,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "fluent-korean",
+      "github": "https://github.com/snflkd/fluent-korean",
+      "stars": 1557,
+      "forks": 99,
+      "score": 35.91,
+      "rank_global": 77,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "FARM",
+      "github": "https://github.com/deepset-ai/FARM",
+      "stars": 1753,
+      "forks": 242,
+      "score": 37.21,
+      "rank_global": null,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "KoAlpaca",
+      "github": "https://github.com/Beomi/KoAlpaca",
+      "stars": 1569,
+      "forks": 221,
+      "score": 36.65,
+      "rank_global": 76,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "KoBERT",
+      "github": "https://github.com/SKTBrain/KoBERT",
+      "stars": 1423,
+      "forks": 373,
+      "score": 36.68,
+      "rank_global": 75,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "pororo",
+      "github": "https://github.com/kakaobrain/pororo",
+      "stars": 1300,
+      "forks": 213,
+      "score": 35.8,
+      "rank_global": null,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "evolutionary-model-merge",
+      "github": "https://github.com/SakanaAI/evolutionary-model-merge",
+      "stars": 1439,
+      "forks": 125,
+      "score": 35.77,
+      "rank_global": 78,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "TANGO",
+      "github": "https://github.com/CyberAgentAILab/TANGO",
+      "stars": 1167,
+      "forks": 150,
+      "score": 35.02,
+      "rank_global": 79,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "kuromoji",
+      "github": "https://github.com/atilika/kuromoji",
+      "stars": 1067,
+      "forks": 140,
+      "score": 34.57,
+      "rank_global": 80,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "soynlp",
+      "github": "https://github.com/lovit/soynlp",
+      "stars": 993,
+      "forks": 179,
+      "score": 37.48,
+      "rank_global": 73,
+      "status": "✨ Fresh"
+    },
+    {
+      "name": "kuromoji.js",
+      "github": "https://github.com/takuyaa/kuromoji.js",
+      "stars": 1012,
+      "forks": 155,
+      "score": 34.43,
+      "rank_global": 81,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "kogpt",
+      "github": "https://github.com/kakaobrain/kogpt",
+      "stars": 1011,
+      "forks": 133,
+      "score": 34.3,
+      "rank_global": 83,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "cmaes",
+      "github": "https://github.com/CyberAgentAILab/cmaes",
+      "stars": 518,
+      "forks": 83,
+      "score": 38.98,
+      "rank_global": 69,
+      "status": "⚡ Active"
+    },
+    {
+      "name": "Korpora",
+      "github": "https://github.com/ko-nlp/Korpora",
+      "stars": 761,
+      "forks": 79,
+      "score": 32.61,
+      "rank_global": 84,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "KoELECTRA",
+      "github": "https://github.com/monologg/KoELECTRA",
+      "stars": 641,
+      "forks": 135,
+      "score": 32.33,
+      "rank_global": 85,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "KoGPT2",
+      "github": "https://github.com/SKT-AI/KoGPT2",
+      "stars": 558,
+      "forks": 100,
+      "score": 31.47,
+      "rank_global": 86,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "KULLM",
+      "github": "https://github.com/nlpai-lab/KULLM",
+      "stars": 587,
+      "forks": 68,
+      "score": 34.35,
+      "rank_global": 82,
+      "status": "✨ Fresh"
+    },
+    {
+      "name": "mecab-python3",
+      "github": "https://github.com/SamuraiT/mecab-python3",
+      "stars": 579,
+      "forks": 53,
+      "score": 31.08,
+      "rank_global": 87,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "KoBART",
+      "github": "https://github.com/SKT-AI/KoBART",
+      "stars": 471,
+      "forks": 94,
+      "score": 45.68,
+      "rank_global": 58,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "PyKoSpacing",
+      "github": "https://github.com/haven-jeon/PyKoSpacing",
+      "stars": 444,
+      "forks": 117,
+      "score": 38.61,
+      "rank_global": 72,
+      "status": "⚡ Active"
+    },
+    {
+      "name": "KcBERT",
+      "github": "https://github.com/Beomi/KcBERT",
+      "stars": 496,
+      "forks": 46,
+      "score": 30.28,
+      "rank_global": 89,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "cord",
+      "github": "https://github.com/clovaai/cord",
+      "stars": 500,
+      "forks": 45,
+      "score": 30.3,
+      "rank_global": 88,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "polyglot",
+      "github": "https://github.com/EleutherAI/polyglot",
+      "stars": 488,
+      "forks": 42,
+      "score": 30.13,
+      "rank_global": 90,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "SudachiPy",
+      "github": "https://github.com/WorksApplications/SudachiPy",
+      "stars": 440,
+      "forks": 52,
+      "score": 29.87,
+      "rank_global": null,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "llm-jp-eval",
+      "github": "https://github.com/llm-jp/llm-jp-eval",
+      "stars": 175,
+      "forks": 50,
+      "score": 40.83,
+      "rank_global": 66,
+      "status": "🔥 Hot"
+    },
+    {
+      "name": "mistral-eval",
+      "github": "https://github.com/mistralai/mistral-evals",
+      "stars": 94,
+      "forks": 17,
+      "score": 22.19,
+      "rank_global": 91,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "line-distilbert-jp",
+      "github": "https://github.com/line/LINE-DistilBERT-Japanese",
+      "stars": 47,
+      "forks": 1,
+      "score": 16.72,
+      "rank_global": 92,
+      "status": "💤 Stable"
+    },
+    {
+      "name": "luminous",
+      "github": "https://github.com/Aleph-Alpha/luminous",
+      "stars": 0,
+      "forks": 0,
+      "score": 0.0,
+      "rank_global": null,
+      "status": "unavailable"
+    },
+    {
+      "name": "kotoba-whisper",
+      "github": "https://github.com/Kotoba-Tech/kotoba-whisper-v2.0",
+      "stars": 0,
+      "forks": 0,
+      "score": 0.0,
+      "rank_global": null,
+      "status": "unavailable"
+    },
+    {
+      "name": "fugumt",
+      "github": "https://github.com/staka/fugumt",
+      "stars": 0,
+      "forks": 0,
+      "score": 0.0,
+      "rank_global": null,
+      "status": "unavailable"
+    }
+  ]
+}

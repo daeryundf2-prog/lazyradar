@@ -1,105 +1,105 @@
 {
-  "last_searched_at": "2026-11-30 07:22:11 UTC",
+  "last_searched_at": "2026-12-07 07:18:38 UTC",
   "total_emerging": 9,
   "candidates": [
     {
       "name": "rea",
       "full_name": "morluto/rea",
       "github": "https://github.com/morluto/rea",
-      "stars": 483769,
-      "forks": 117340,
-      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "stars": 491732,
+      "forks": 118659,
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
-      "pushed_at": "2026-11-30T07:19:13Z",
-      "discovered_at": "2026-11-30"
+      "pushed_at": "2026-12-07T07:16:46Z",
+      "discovered_at": "2026-12-07"
     },
     {
       "name": "ECC",
       "full_name": "affaan-m/ECC",
       "github": "https://github.com/affaan-m/ECC",
-      "stars": 313173,
-      "forks": 45979,
+      "stars": 317865,
+      "forks": 46539,
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
-      "pushed_at": "2026-11-30T04:56:54Z",
-      "discovered_at": "2026-11-30"
+      "pushed_at": "2026-12-07T04:56:18Z",
+      "discovered_at": "2026-12-07"
     },
     {
       "name": "firecrawl",
       "full_name": "firecrawl/firecrawl",
       "github": "https://github.com/firecrawl/firecrawl",
-      "stars": 213188,
-      "forks": 11328,
-      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "stars": 217702,
+      "forks": 11643,
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "pushed_at": "2026-11-29T19:41:16Z",
-      "discovered_at": "2026-11-30"
-    },
-    {
-      "name": "open-webui",
-      "full_name": "open-webui/open-webui",
-      "github": "https://github.com/open-webui/open-webui",
-      "stars": 159841,
-      "forks": 23198,
-      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "language": "Svelte",
-      "pushed_at": "2026-11-27T16:00:01Z",
-      "discovered_at": "2026-11-30"
+      "pushed_at": "2026-12-06T23:37:49Z",
+      "discovered_at": "2026-12-07"
     },
     {
       "name": "JavaGuide",
       "full_name": "Snailclimb/JavaGuide",
       "github": "https://github.com/Snailclimb/JavaGuide",
-      "stars": 159716,
-      "forks": 46084,
+      "stars": 159808,
+      "forks": 46075,
       "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
       "language": "JavaScript",
-      "pushed_at": "2026-11-27T13:17:09Z",
-      "discovered_at": "2026-11-30"
+      "pushed_at": "2026-12-05T07:39:30Z",
+      "discovered_at": "2026-12-07"
     },
     {
       "name": "play-ht-pro-2026",
       "full_name": "shashanks44/play-ht-pro-2026",
       "github": "https://github.com/shashanks44/play-ht-pro-2026",
-      "stars": 111,
-      "forks": 1,
+      "stars": 332,
+      "forks": 0,
       "description": "Play Ht Pro 2026 for Windows 10/11. Generates realistic text to speech from scripts, fine tunes voice pitch and emotion, and exports audio files for videos, podcasts and narration projects.",
       "language": "Rust",
       "pushed_at": "2026-11-28T17:17:10Z",
-      "discovered_at": "2026-11-30"
+      "discovered_at": "2026-12-07"
     },
     {
       "name": "fakeyou-pro",
       "full_name": "YashRamirez/fakeyou-pro",
       "github": "https://github.com/YashRamirez/fakeyou-pro",
-      "stars": 108,
-      "forks": 1,
+      "stars": 330,
+      "forks": 0,
       "description": "Fakeyou Pro for Windows 10/11. Generates realistic AI voiceovers and text-to-speech clips from typed scripts, letting creators narrate videos, podcasts and game characters with dozens of built-in voices and languages.",
       "language": "Rust",
       "pushed_at": "2026-11-28T17:16:37Z",
-      "discovered_at": "2026-11-30"
+      "discovered_at": "2026-12-07"
     },
     {
-      "name": "voite",
-      "full_name": "locvel/voite",
-      "github": "https://github.com/locvel/voite",
-      "stars": 102,
-      "forks": 1,
-      "description": "Offline-first encrypted voice recorder and diary with local speech-to-text transcription",
-      "language": "Dart",
-      "pushed_at": "2026-11-27T19:38:29Z",
-      "discovered_at": "2026-11-30"
-    },
-    {
-      "name": "aura",
-      "full_name": "kyutai-labs/aura",
-      "github": "https://github.com/kyutai-labs/aura",
-      "stars": 65,
-      "forks": 7,
-      "description": "AURA is a 1.3B speech-to-video generative model that runs in real time on a single H100 GPU at 576px resolution.",
+      "name": "fast-dpdfnet",
+      "full_name": "suyash-singh101/fast-dpdfnet",
+      "github": "https://github.com/suyash-singh101/fast-dpdfnet",
+      "stars": 266,
+      "forks": 20,
+      "description": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
       "language": "Python",
-      "pushed_at": "2026-11-23T15:59:29Z",
-      "discovered_at": "2026-11-30"
+      "pushed_at": "2026-12-06T12:49:47Z",
+      "discovered_at": "2026-12-07"
+    },
+    {
+      "name": "wondershare-virbo-pro",
+      "full_name": "bitpatchsouth07/wondershare-virbo-pro",
+      "github": "https://github.com/bitpatchsouth07/wondershare-virbo-pro",
+      "stars": 177,
+      "forks": 0,
+      "description": "Wondershare Virbo Pro: AI avatar video generator for Windows 10/11, with talking photo animation, text-to-speech voice cloning, multi-language lip sync and template library for marketing and social media teams.",
+      "language": "Rust",
+      "pushed_at": "2026-12-03T23:40:10Z",
+      "discovered_at": "2026-12-07"
+    },
+    {
+      "name": "final-draft-13",
+      "full_name": "aydinjonathan/final-draft-13",
+      "github": "https://github.com/aydinjonathan/final-draft-13",
+      "stars": 175,
+      "forks": 0,
+      "description": "Final Draft 13: screenwriting and script formatting software for Windows 10/11, with industry-standard screenplay templates, collaboration and revision tracking, real-time pagination and speech-to-script tools for film and TV writers.",
+      "language": "Rust",
+      "pushed_at": "2026-12-03T22:50:02Z",
+      "discovered_at": "2026-12-07"
     }
   ]
 }
