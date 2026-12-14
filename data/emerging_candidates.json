@@ -1,105 +1,116 @@
 {
-  "last_searched_at": "2026-12-07 07:18:38 UTC",
-  "total_emerging": 9,
+  "last_searched_at": "2026-12-14 13:23:03 UTC",
+  "total_emerging": 10,
   "candidates": [
     {
       "name": "rea",
       "full_name": "morluto/rea",
       "github": "https://github.com/morluto/rea",
-      "stars": 491732,
-      "forks": 118659,
+      "stars": 499066,
+      "forks": 119846,
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
-      "pushed_at": "2026-12-07T07:16:46Z",
-      "discovered_at": "2026-12-07"
+      "pushed_at": "2026-12-14T13:02:23Z",
+      "discovered_at": "2026-12-14"
     },
     {
       "name": "ECC",
       "full_name": "affaan-m/ECC",
       "github": "https://github.com/affaan-m/ECC",
-      "stars": 317865,
-      "forks": 46539,
+      "stars": 322702,
+      "forks": 47220,
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
-      "pushed_at": "2026-12-07T04:56:18Z",
-      "discovered_at": "2026-12-07"
+      "pushed_at": "2026-12-14T04:56:25Z",
+      "discovered_at": "2026-12-14"
     },
     {
       "name": "firecrawl",
       "full_name": "firecrawl/firecrawl",
       "github": "https://github.com/firecrawl/firecrawl",
-      "stars": 217702,
-      "forks": 11643,
+      "stars": 220248,
+      "forks": 11612,
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "pushed_at": "2026-12-06T23:37:49Z",
-      "discovered_at": "2026-12-07"
+      "pushed_at": "2026-12-14T06:48:13Z",
+      "discovered_at": "2026-12-14"
     },
     {
-      "name": "JavaGuide",
-      "full_name": "Snailclimb/JavaGuide",
-      "github": "https://github.com/Snailclimb/JavaGuide",
-      "stars": 159808,
-      "forks": 46075,
-      "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
+      "name": "ponytail",
+      "full_name": "DietrichGebert/ponytail",
+      "github": "https://github.com/DietrichGebert/ponytail",
+      "stars": 212879,
+      "forks": 12864,
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "pushed_at": "2026-12-05T07:39:30Z",
-      "discovered_at": "2026-12-07"
+      "pushed_at": "2026-12-14T13:20:09Z",
+      "discovered_at": "2026-12-14"
     },
     {
-      "name": "play-ht-pro-2026",
-      "full_name": "shashanks44/play-ht-pro-2026",
-      "github": "https://github.com/shashanks44/play-ht-pro-2026",
-      "stars": 332,
-      "forks": 0,
-      "description": "Play Ht Pro 2026 for Windows 10/11. Generates realistic text to speech from scripts, fine tunes voice pitch and emotion, and exports audio files for videos, podcasts and narration projects.",
+      "name": "cc-switch",
+      "full_name": "farion1231/cc-switch",
+      "github": "https://github.com/farion1231/cc-switch",
+      "stars": 161169,
+      "forks": 10482,
+      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "language": "Rust",
-      "pushed_at": "2026-11-28T17:17:10Z",
-      "discovered_at": "2026-12-07"
-    },
-    {
-      "name": "fakeyou-pro",
-      "full_name": "YashRamirez/fakeyou-pro",
-      "github": "https://github.com/YashRamirez/fakeyou-pro",
-      "stars": 330,
-      "forks": 0,
-      "description": "Fakeyou Pro for Windows 10/11. Generates realistic AI voiceovers and text-to-speech clips from typed scripts, letting creators narrate videos, podcasts and game characters with dozens of built-in voices and languages.",
-      "language": "Rust",
-      "pushed_at": "2026-11-28T17:16:37Z",
-      "discovered_at": "2026-12-07"
+      "pushed_at": "2026-12-14T08:29:59Z",
+      "discovered_at": "2026-12-14"
     },
     {
       "name": "fast-dpdfnet",
       "full_name": "suyash-singh101/fast-dpdfnet",
       "github": "https://github.com/suyash-singh101/fast-dpdfnet",
-      "stars": 266,
-      "forks": 20,
+      "stars": 729,
+      "forks": 60,
       "description": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
       "language": "Python",
-      "pushed_at": "2026-12-06T12:49:47Z",
-      "discovered_at": "2026-12-07"
+      "pushed_at": "2026-12-10T11:10:38Z",
+      "discovered_at": "2026-12-14"
     },
     {
-      "name": "wondershare-virbo-pro",
-      "full_name": "bitpatchsouth07/wondershare-virbo-pro",
-      "github": "https://github.com/bitpatchsouth07/wondershare-virbo-pro",
-      "stars": 177,
-      "forks": 0,
-      "description": "Wondershare Virbo Pro: AI avatar video generator for Windows 10/11, with talking photo animation, text-to-speech voice cloning, multi-language lip sync and template library for marketing and social media teams.",
-      "language": "Rust",
-      "pushed_at": "2026-12-03T23:40:10Z",
-      "discovered_at": "2026-12-07"
+      "name": "tstt",
+      "full_name": "spelabs-ai/tstt",
+      "github": "https://github.com/spelabs-ai/tstt",
+      "stars": 227,
+      "forks": 21,
+      "description": "Speech to text that never leaves your device. Tiny, fast C99 engine for CPU and WebAssembly.",
+      "language": "C",
+      "pushed_at": "2026-12-11T10:04:45Z",
+      "discovered_at": "2026-12-14"
     },
     {
-      "name": "final-draft-13",
-      "full_name": "aydinjonathan/final-draft-13",
-      "github": "https://github.com/aydinjonathan/final-draft-13",
-      "stars": 175,
-      "forks": 0,
-      "description": "Final Draft 13: screenwriting and script formatting software for Windows 10/11, with industry-standard screenplay templates, collaboration and revision tracking, real-time pagination and speech-to-script tools for film and TV writers.",
-      "language": "Rust",
-      "pushed_at": "2026-12-03T22:50:02Z",
-      "discovered_at": "2026-12-07"
+      "name": "caesura",
+      "full_name": "Manifestro/caesura",
+      "github": "https://github.com/Manifestro/caesura",
+      "stars": 217,
+      "forks": 3,
+      "description": "Text-to-speech that sounds like a person talking: fillers, pauses and liveliness on a dial",
+      "language": "Python",
+      "pushed_at": "2026-12-09T05:49:50Z",
+      "discovered_at": "2026-12-14"
+    },
+    {
+      "name": "open-cascade",
+      "full_name": "egotv/open-cascade",
+      "github": "https://github.com/egotv/open-cascade",
+      "stars": 127,
+      "forks": 12,
+      "description": "Open-source speech to speech, fully local, alternative to GPT-Live. One command runs the whole call on your Mac or GPU.",
+      "language": "Python",
+      "pushed_at": "2026-12-11T16:13:33Z",
+      "discovered_at": "2026-12-14"
+    },
+    {
+      "name": "tiny-voca-de",
+      "full_name": "marselnenaj/tiny-voca-de",
+      "github": "https://github.com/marselnenaj/tiny-voca-de",
+      "stars": 112,
+      "forks": 4,
+      "description": "Small German conversational text-to-speech: two voices in 20 MB, 270x real time on a CPU. Built on tiny-voca.",
+      "language": "Python",
+      "pushed_at": "2026-12-02T18:28:26Z",
+      "discovered_at": "2026-12-14"
     }
   ]
 }
